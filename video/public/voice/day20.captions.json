@@ -1,0 +1,1192 @@
+[
+ {
+  "text": "عملت",
+  "startMs": 140,
+  "endMs": 650,
+  "timestampMs": 280,
+  "confidence": 0.816891
+ },
+ {
+  "text": " فريق",
+  "startMs": 650,
+  "endMs": 1280,
+  "timestampMs": 680,
+  "confidence": 0.949152
+ },
+ {
+  "text": " من",
+  "startMs": 1280,
+  "endMs": 1280,
+  "timestampMs": 1360,
+  "confidence": 0.924015
+ },
+ {
+  "text": " ثلاث",
+  "startMs": 1280,
+  "endMs": 1570,
+  "timestampMs": 1560,
+  "confidence": 0.519639
+ },
+ {
+  "text": " وكلاء",
+  "startMs": 1570,
+  "endMs": 2000,
+  "timestampMs": 1840,
+  "confidence": 0.590176
+ },
+ {
+  "text": " يكتبوني",
+  "startMs": 2000,
+  "endMs": 2840,
+  "timestampMs": 2320,
+  "confidence": 0.895047
+ },
+ {
+  "text": " بوست",
+  "startMs": 2840,
+  "endMs": 3200,
+  "timestampMs": 2900,
+  "confidence": 0.39212
+ },
+ {
+  "text": " لينكد",
+  "startMs": 3200,
+  "endMs": 3610,
+  "timestampMs": 3300,
+  "confidence": 0.557633
+ },
+ {
+  "text": " ان",
+  "startMs": 3610,
+  "endMs": 4020,
+  "timestampMs": 3700,
+  "confidence": 0.649697
+ },
+ {
+  "text": " والنتيجة",
+  "startMs": 4020,
+  "endMs": 4860,
+  "timestampMs": 4080,
+  "confidence": 0.396671
+ },
+ {
+  "text": " فضيحة",
+  "startMs": 4860,
+  "endMs": 5460,
+  "timestampMs": 4760,
+  "confidence": 0.977632
+ },
+ {
+  "text": "أنا",
+  "startMs": 5665,
+  "endMs": 5835,
+  "timestampMs": 6345,
+  "confidence": 0.552663
+ },
+ {
+  "text": " محمد",
+  "startMs": 5835,
+  "endMs": 6325,
+  "timestampMs": 6505,
+  "confidence": 0.968948
+ },
+ {
+  "text": " ابو",
+  "startMs": 6325,
+  "endMs": 6705,
+  "timestampMs": 6805,
+  "confidence": 0.56252
+ },
+ {
+  "text": " سعادة",
+  "startMs": 6705,
+  "endMs": 7445,
+  "timestampMs": 6945,
+  "confidence": 0.948882
+ },
+ {
+  "text": " مهندس",
+  "startMs": 7445,
+  "endMs": 7855,
+  "timestampMs": 7665,
+  "confidence": 0.617535
+ },
+ {
+  "text": " ومدرب",
+  "startMs": 7855,
+  "endMs": 8365,
+  "timestampMs": 8125,
+  "confidence": 0.96883
+ },
+ {
+  "text": " ذكاء",
+  "startMs": 8365,
+  "endMs": 8775,
+  "timestampMs": 8685,
+  "confidence": 0.934356
+ },
+ {
+  "text": " إصطناعي",
+  "startMs": 8775,
+  "endMs": 9605,
+  "timestampMs": 9165,
+  "confidence": 0.507205
+ },
+ {
+  "text": " وهذه",
+  "startMs": 9605,
+  "endMs": 10245,
+  "timestampMs": 10045,
+  "confidence": 0.919274
+ },
+ {
+  "text": " السلسلة",
+  "startMs": 10245,
+  "endMs": 10815,
+  "timestampMs": 10345,
+  "confidence": 0.89251
+ },
+ {
+  "text": " 30",
+  "startMs": 10815,
+  "endMs": 11145,
+  "timestampMs": 10785,
+  "confidence": 0.633468
+ },
+ {
+  "text": " يوم",
+  "startMs": 11145,
+  "endMs": 11525,
+  "timestampMs": 11185,
+  "confidence": 0.993621
+ },
+ {
+  "text": " كل",
+  "startMs": 11525,
+  "endMs": 11725,
+  "timestampMs": 11805,
+  "confidence": 0.998144
+ },
+ {
+  "text": " يوم",
+  "startMs": 11725,
+  "endMs": 11945,
+  "timestampMs": 11925,
+  "confidence": 0.99964
+ },
+ {
+  "text": " تطبيق",
+  "startMs": 11945,
+  "endMs": 12355,
+  "timestampMs": 12145,
+  "confidence": 0.99894
+ },
+ {
+  "text": " ذكاء",
+  "startMs": 12355,
+  "endMs": 12685,
+  "timestampMs": 12525,
+  "confidence": 0.998053
+ },
+ {
+  "text": " إصطناعي",
+  "startMs": 12685,
+  "endMs": 13255,
+  "timestampMs": 13045,
+  "confidence": 0.997276
+ },
+ {
+  "text": " من",
+  "startMs": 13255,
+  "endMs": 13675,
+  "timestampMs": 13505,
+  "confidence": 0.983331
+ },
+ {
+  "text": " السفر",
+  "startMs": 13675,
+  "endMs": 14005,
+  "timestampMs": 13725,
+  "confidence": 0.980479
+ },
+ {
+  "text": " واليوم",
+  "startMs": 14005,
+  "endMs": 14535,
+  "timestampMs": 14445,
+  "confidence": 0.763492
+ },
+ {
+  "text": " اليوم",
+  "startMs": 14535,
+  "endMs": 14995,
+  "timestampMs": 14905,
+  "confidence": 0.866282
+ },
+ {
+  "text": " العشرين",
+  "startMs": 14995,
+  "endMs": 15645,
+  "timestampMs": 15305,
+  "confidence": 0.671711
+ },
+ {
+  "text": " الباحث",
+  "startMs": 15645,
+  "endMs": 16745,
+  "timestampMs": 16705,
+  "confidence": 0.9989
+ },
+ {
+  "text": " يجمع",
+  "startMs": 16745,
+  "endMs": 17465,
+  "timestampMs": 17445,
+  "confidence": 0.608744
+ },
+ {
+  "text": " خمس",
+  "startMs": 17465,
+  "endMs": 18005,
+  "timestampMs": 18065,
+  "confidence": 0.817535
+ },
+ {
+  "text": " حقائق",
+  "startMs": 18005,
+  "endMs": 18983,
+  "timestampMs": 18385,
+  "confidence": 0.997409
+ },
+ {
+  "text": "والكاتب",
+  "startMs": 19283,
+  "endMs": 19733,
+  "timestampMs": 19423,
+  "confidence": 0.389537
+ },
+ {
+  "text": " بيكتب",
+  "startMs": 19733,
+  "endMs": 20303,
+  "timestampMs": 20123,
+  "confidence": 0.494991
+ },
+ {
+  "text": " البوست",
+  "startMs": 20303,
+  "endMs": 20923,
+  "timestampMs": 20643,
+  "confidence": 0.920746
+ },
+ {
+  "text": " والمحرر",
+  "startMs": 20923,
+  "endMs": 21963,
+  "timestampMs": 21323,
+  "confidence": 0.989249
+ },
+ {
+  "text": " بقويه",
+  "startMs": 21963,
+  "endMs": 22743,
+  "timestampMs": 22223,
+  "confidence": 0.982849
+ },
+ {
+  "text": " وبقصر",
+  "startMs": 22743,
+  "endMs": 23363,
+  "timestampMs": 22943,
+  "confidence": 0.732947
+ },
+ {
+  "text": " الموضوع",
+  "startMs": 23363,
+  "endMs": 25063,
+  "timestampMs": 24683,
+  "confidence": 0.995471
+ },
+ {
+  "text": " لان",
+  "startMs": 25063,
+  "endMs": 25343,
+  "timestampMs": 25243,
+  "confidence": 0.280117
+ },
+ {
+  "text": " قسمت",
+  "startMs": 25343,
+  "endMs": 25823,
+  "timestampMs": 25483,
+  "confidence": 0.767939
+ },
+ {
+  "text": " الأداء",
+  "startMs": 25823,
+  "endMs": 26383,
+  "timestampMs": 26383,
+  "confidence": 0.844289
+ },
+ {
+  "text": " اللي",
+  "startMs": 26383,
+  "endMs": 26803,
+  "timestampMs": 26883,
+  "confidence": 0.587077
+ },
+ {
+  "text": " استملناها",
+  "startMs": 26803,
+  "endMs": 27643,
+  "timestampMs": 27063,
+  "confidence": 0.994401
+ },
+ {
+  "text": " الأسبوع",
+  "startMs": 27643,
+  "endMs": 28263,
+  "timestampMs": 27823,
+  "confidence": 0.517976
+ },
+ {
+  "text": " كامل",
+  "startMs": 28263,
+  "endMs": 29203,
+  "timestampMs": 28443,
+  "confidence": 0.957012
+ },
+ {
+  "text": " النتيجة",
+  "startMs": 29203,
+  "endMs": 30708,
+  "timestampMs": 30023,
+  "confidence": 0.999664
+ },
+ {
+  "text": "المحرر",
+  "startMs": 30898,
+  "endMs": 32118,
+  "timestampMs": 31068,
+  "confidence": 0.676715
+ },
+ {
+  "text": " كتب",
+  "startMs": 32118,
+  "endMs": 32708,
+  "timestampMs": 31728,
+  "confidence": 0.728871
+ },
+ {
+  "text": " يبدو",
+  "startMs": 32708,
+  "endMs": 32958,
+  "timestampMs": 32488,
+  "confidence": 0.540596
+ },
+ {
+  "text": " ان",
+  "startMs": 32958,
+  "endMs": 33088,
+  "timestampMs": 33088,
+  "confidence": 0.498976
+ },
+ {
+  "text": " لانجو",
+  "startMs": 33088,
+  "endMs": 33398,
+  "timestampMs": 33288,
+  "confidence": 0.34499
+ },
+ {
+  "text": " سميث",
+  "startMs": 33398,
+  "endMs": 33708,
+  "timestampMs": 33688,
+  "confidence": 0.91572
+ },
+ {
+  "text": " مش",
+  "startMs": 33708,
+  "endMs": 34118,
+  "timestampMs": 34328,
+  "confidence": 0.818682
+ },
+ {
+  "text": " معروف",
+  "startMs": 34118,
+  "endMs": 35108,
+  "timestampMs": 34648,
+  "confidence": 0.987615
+ },
+ {
+  "text": " بشكل",
+  "startMs": 35108,
+  "endMs": 35808,
+  "timestampMs": 35148,
+  "confidence": 0.969488
+ },
+ {
+  "text": " واسع",
+  "startMs": 35808,
+  "endMs": 36708,
+  "timestampMs": 35728,
+  "confidence": 0.813181
+ },
+ {
+  "text": " ودخل",
+  "startMs": 36708,
+  "endMs": 37388,
+  "timestampMs": 36728,
+  "confidence": 0.896735
+ },
+ {
+  "text": " كلمة",
+  "startMs": 37388,
+  "endMs": 38078,
+  "timestampMs": 37728,
+  "confidence": 0.963357
+ },
+ {
+  "text": " صيني",
+  "startMs": 38078,
+  "endMs": 38768,
+  "timestampMs": 38368,
+  "confidence": 0.855795
+ },
+ {
+  "text": " بالنص",
+  "startMs": 38768,
+  "endMs": 39708,
+  "timestampMs": 38728,
+  "confidence": 0.948191
+ },
+ {
+  "text": " ليش؟",
+  "startMs": 39708,
+  "endMs": 40838,
+  "timestampMs": 40228,
+  "confidence": 0.815301
+ },
+ {
+  "text": " لانه",
+  "startMs": 40838,
+  "endMs": 41388,
+  "timestampMs": 40908,
+  "confidence": 0.761058
+ },
+ {
+  "text": " الباحث",
+  "startMs": 41388,
+  "endMs": 42138,
+  "timestampMs": 41348,
+  "confidence": 0.977887
+ },
+ {
+  "text": " ما",
+  "startMs": 42138,
+  "endMs": 42398,
+  "timestampMs": 41848,
+  "confidence": 0.770059
+ },
+ {
+  "text": " معه",
+  "startMs": 42398,
+  "endMs": 42788,
+  "timestampMs": 42088,
+  "confidence": 0.989657
+ },
+ {
+  "text": " اداة",
+  "startMs": 42788,
+  "endMs": 43308,
+  "timestampMs": 42408,
+  "confidence": 0.848736
+ },
+ {
+  "text": " بحث",
+  "startMs": 43308,
+  "endMs": 43708,
+  "timestampMs": 42908,
+  "confidence": 0.949663
+ },
+ {
+  "text": " بجمع",
+  "startMs": 43708,
+  "endMs": 44228,
+  "timestampMs": 43848,
+  "confidence": 0.780231
+ },
+ {
+  "text": " حقائق",
+  "startMs": 44228,
+  "endMs": 44878,
+  "timestampMs": 44428,
+  "confidence": 0.994446
+ },
+ {
+  "text": " من",
+  "startMs": 44878,
+  "endMs": 45138,
+  "timestampMs": 44928,
+  "confidence": 0.9769
+ },
+ {
+  "text": " راسه",
+  "startMs": 45138,
+  "endMs": 45708,
+  "timestampMs": 45088,
+  "confidence": 0.990137
+ },
+ {
+  "text": "سوما",
+  "startMs": 45708,
+  "endMs": 46118,
+  "timestampMs": 45968,
+  "confidence": 0.191384
+ },
+ {
+  "text": " بيعرف.",
+  "startMs": 46118,
+  "endMs": 47418,
+  "timestampMs": 46248,
+  "confidence": 0.939015
+ },
+ {
+  "text": " الدرس",
+  "startMs": 47418,
+  "endMs": 48188,
+  "timestampMs": 47768,
+  "confidence": 0.958631
+ },
+ {
+  "text": " فريق",
+  "startMs": 48188,
+  "endMs": 48588,
+  "timestampMs": 48308,
+  "confidence": 0.948384
+ },
+ {
+  "text": " قوي",
+  "startMs": 48588,
+  "endMs": 48788,
+  "timestampMs": 48668,
+  "confidence": 0.991778
+ },
+ {
+  "text": " من",
+  "startMs": 48788,
+  "endMs": 48988,
+  "timestampMs": 49008,
+  "confidence": 0.992185
+ },
+ {
+  "text": " غير",
+  "startMs": 48988,
+  "endMs": 49308,
+  "timestampMs": 49168,
+  "confidence": 0.988203
+ },
+ {
+  "text": " معلومات",
+  "startMs": 49308,
+  "endMs": 49798,
+  "timestampMs": 49488,
+  "confidence": 0.969349
+ },
+ {
+  "text": " صح.",
+  "startMs": 49798,
+  "endMs": 50028,
+  "timestampMs": 49928,
+  "confidence": 0.939813
+ },
+ {
+  "text": " بطلة",
+  "startMs": 50028,
+  "endMs": 50748,
+  "timestampMs": 50328,
+  "confidence": 0.841397
+ },
+ {
+  "text": " غلط",
+  "startMs": 50748,
+  "endMs": 51048,
+  "timestampMs": 50928,
+  "confidence": 0.763502
+ },
+ {
+  "text": " بشكل",
+  "startMs": 51048,
+  "endMs": 51528,
+  "timestampMs": 51228,
+  "confidence": 0.670886
+ },
+ {
+  "text": " امرتب.",
+  "startMs": 51528,
+  "endMs": 52508,
+  "timestampMs": 51648,
+  "confidence": 0.951457
+ },
+ {
+  "text": " اعطي",
+  "startMs": 52508,
+  "endMs": 53408,
+  "timestampMs": 52908,
+  "confidence": 0.912159
+ },
+ {
+  "text": " الباحث",
+  "startMs": 53408,
+  "endMs": 54418,
+  "timestampMs": 53508,
+  "confidence": 0.993663
+ },
+ {
+  "text": " اداة",
+  "startMs": 54418,
+  "endMs": 55068,
+  "timestampMs": 53908,
+  "confidence": 0.966038
+ },
+ {
+  "text": " بحث",
+  "startMs": 55068,
+  "endMs": 55618,
+  "timestampMs": 54288,
+  "confidence": 0.991787
+ },
+ {
+  "text": " او",
+  "startMs": 55618,
+  "endMs": 55834,
+  "timestampMs": 54748,
+  "confidence": 0.995484
+ },
+ {
+  "text": " ملفه.",
+  "startMs": 56088,
+  "endMs": 55834,
+  "timestampMs": 54908,
+  "confidence": 0.958945
+ },
+ {
+  "text": "وين",
+  "startMs": 56054,
+  "endMs": 56494,
+  "timestampMs": 56574,
+  "confidence": 0.361541
+ },
+ {
+  "text": " بتفيده",
+  "startMs": 56494,
+  "endMs": 57834,
+  "timestampMs": 56874,
+  "confidence": 0.413936
+ },
+ {
+  "text": " قبل",
+  "startMs": 57834,
+  "endMs": 58104,
+  "timestampMs": 57714,
+  "confidence": 0.377423
+ },
+ {
+  "text": " ما",
+  "startMs": 58104,
+  "endMs": 58304,
+  "timestampMs": 58034,
+  "confidence": 0.886052
+ },
+ {
+  "text": " تبني",
+  "startMs": 58304,
+  "endMs": 58674,
+  "timestampMs": 58254,
+  "confidence": 0.959082
+ },
+ {
+  "text": " فاريق",
+  "startMs": 58674,
+  "endMs": 59214,
+  "timestampMs": 58714,
+  "confidence": 0.963031
+ },
+ {
+  "text": " وكلاء",
+  "startMs": 59214,
+  "endMs": 59654,
+  "timestampMs": 59134,
+  "confidence": 0.820551
+ },
+ {
+  "text": " تأكد",
+  "startMs": 59654,
+  "endMs": 60274,
+  "timestampMs": 59974,
+  "confidence": 0.361705
+ },
+ {
+  "text": " انه",
+  "startMs": 60274,
+  "endMs": 60664,
+  "timestampMs": 60674,
+  "confidence": 0.863244
+ },
+ {
+  "text": " كل",
+  "startMs": 60664,
+  "endMs": 60994,
+  "timestampMs": 60994,
+  "confidence": 0.978742
+ },
+ {
+  "text": " وكيل",
+  "startMs": 60994,
+  "endMs": 61434,
+  "timestampMs": 61134,
+  "confidence": 0.97677
+ },
+ {
+  "text": " معه",
+  "startMs": 61434,
+  "endMs": 61834,
+  "timestampMs": 61754,
+  "confidence": 0.968238
+ },
+ {
+  "text": " اداة",
+  "startMs": 61834,
+  "endMs": 62494,
+  "timestampMs": 62074,
+  "confidence": 0.812918
+ },
+ {
+  "text": " او",
+  "startMs": 62494,
+  "endMs": 62834,
+  "timestampMs": 62854,
+  "confidence": 0.873845
+ },
+ {
+  "text": " مصدر",
+  "startMs": 62834,
+  "endMs": 63334,
+  "timestampMs": 63074,
+  "confidence": 0.942212
+ },
+ {
+  "text": " يشتغل",
+  "startMs": 63334,
+  "endMs": 63934,
+  "timestampMs": 63534,
+  "confidence": 0.934988
+ },
+ {
+  "text": " منه",
+  "startMs": 63934,
+  "endMs": 64474,
+  "timestampMs": 64134,
+  "confidence": 0.969991
+ },
+ {
+  "text": " واحفظ",
+  "startMs": 64474,
+  "endMs": 65114,
+  "timestampMs": 65354,
+  "confidence": 0.867603
+ },
+ {
+  "text": " هاي",
+  "startMs": 65114,
+  "endMs": 65354,
+  "timestampMs": 65894,
+  "confidence": 0.548929
+ },
+ {
+  "text": " القواعد",
+  "startMs": 65354,
+  "endMs": 66264,
+  "timestampMs": 66234,
+  "confidence": 0.993918
+ },
+ {
+  "text": " الثلاثة",
+  "startMs": 66264,
+  "endMs": 67034,
+  "timestampMs": 66554,
+  "confidence": 0.283898
+ },
+ {
+  "text": " 1-",
+  "startMs": 67034,
+  "endMs": 67674,
+  "timestampMs": 67294,
+  "confidence": 0.459892
+ },
+ {
+  "text": " الباحث",
+  "startMs": 67674,
+  "endMs": 68614,
+  "timestampMs": 67934,
+  "confidence": 0.987627
+ },
+ {
+  "text": "يجب",
+  "startMs": 68750,
+  "endMs": 69100,
+  "timestampMs": 68960,
+  "confidence": 0.269386
+ },
+ {
+  "text": " ان",
+  "startMs": 69100,
+  "endMs": 69270,
+  "timestampMs": 69480,
+  "confidence": 0.210296
+ },
+ {
+  "text": " يجب",
+  "startMs": 69270,
+  "endMs": 69690,
+  "timestampMs": 69620,
+  "confidence": 0.547536
+ },
+ {
+  "text": " ان",
+  "startMs": 69690,
+  "endMs": 69920,
+  "timestampMs": 69780,
+  "confidence": 0.391795
+ },
+ {
+  "text": " يجب",
+  "startMs": 69920,
+  "endMs": 70310,
+  "timestampMs": 69780,
+  "confidence": 0.659205
+ },
+ {
+  "text": " ان",
+  "startMs": 70310,
+  "endMs": 70570,
+  "timestampMs": 70380,
+  "confidence": 0.531077
+ },
+ {
+  "text": " يجب",
+  "startMs": 70570,
+  "endMs": 70860,
+  "timestampMs": 70500,
+  "confidence": 0.748931
+ },
+ {
+  "text": " ان",
+  "startMs": 70860,
+  "endMs": 71260,
+  "timestampMs": 70660,
+  "confidence": 0.691222
+ },
+ {
+  "text": " يجب",
+  "startMs": 71260,
+  "endMs": 71810,
+  "timestampMs": 70660,
+  "confidence": 0.816341
+ },
+ {
+  "text": " ان",
+  "startMs": 71810,
+  "endMs": 71870,
+  "timestampMs": 70980,
+  "confidence": 0.790201
+ },
+ {
+  "text": " يجب",
+  "startMs": 71870,
+  "endMs": 72290,
+  "timestampMs": 71180,
+  "confidence": 0.849237
+ },
+ {
+  "text": " ان",
+  "startMs": 72290,
+  "endMs": 72520,
+  "timestampMs": 71380,
+  "confidence": 0.864394
+ },
+ {
+  "text": " يجب",
+  "startMs": 72520,
+  "endMs": 72910,
+  "timestampMs": 71740,
+  "confidence": 0.859984
+ },
+ {
+  "text": " ان",
+  "startMs": 72910,
+  "endMs": 73300,
+  "timestampMs": 71940,
+  "confidence": 0.900423
+ },
+ {
+  "text": " يجب",
+  "startMs": 73300,
+  "endMs": 73560,
+  "timestampMs": 72560,
+  "confidence": 0.873611
+ },
+ {
+  "text": " ان",
+  "startMs": 73560,
+  "endMs": 73820,
+  "timestampMs": 73420,
+  "confidence": 0.9231
+ },
+ {
+  "text": " يجب",
+  "startMs": 73820,
+  "endMs": 74240,
+  "timestampMs": 73560,
+  "confidence": 0.883785
+ },
+ {
+  "text": " ان",
+  "startMs": 74240,
+  "endMs": 74470,
+  "timestampMs": 74840,
+  "confidence": 0.937374
+ },
+ {
+  "text": " يجب",
+  "startMs": 74470,
+  "endMs": 74860,
+  "timestampMs": 74920,
+  "confidence": 0.900311
+ },
+ {
+  "text": " ان",
+  "startMs": 74860,
+  "endMs": 75120,
+  "timestampMs": 75680,
+  "confidence": 0.947788
+ },
+ {
+  "text": " يجب",
+  "startMs": 75120,
+  "endMs": 75660,
+  "timestampMs": 75680,
+  "confidence": 0.914349
+ },
+ {
+  "text": " ان",
+  "startMs": 75660,
+  "endMs": 75770,
+  "timestampMs": 75880,
+  "confidence": 0.957153
+ },
+ {
+  "text": " يجب",
+  "startMs": 75770,
+  "endMs": 76160,
+  "timestampMs": 75920,
+  "confidence": 0.923981
+ },
+ {
+  "text": " ان",
+  "startMs": 76160,
+  "endMs": 76410,
+  "timestampMs": 75980,
+  "confidence": 0.960936
+ },
+ {
+  "text": " يجب",
+  "startMs": 76410,
+  "endMs": 76810,
+  "timestampMs": 75980,
+  "confidence": 0.930002
+ },
+ {
+  "text": " ان",
+  "startMs": 76810,
+  "endMs": 77070,
+  "timestampMs": 76300,
+  "confidence": 0.963348
+ },
+ {
+  "text": " يجب",
+  "startMs": 77070,
+  "endMs": 77600,
+  "timestampMs": 76480,
+  "confidence": 0.939066
+ },
+ {
+  "text": " ان",
+  "startMs": 77600,
+  "endMs": 77720,
+  "timestampMs": 77640,
+  "confidence": 0.966329
+ },
+ {
+  "text": " اختبر",
+  "startMs": 77720,
+  "endMs": 78370,
+  "timestampMs": 77640,
+  "confidence": 0.00993243
+ },
+ {
+  "text": " كل",
+  "startMs": 78370,
+  "endMs": 78700,
+  "timestampMs": 78780,
+  "confidence": 0.720272
+ },
+ {
+  "text": " وكيل",
+  "startMs": 78700,
+  "endMs": 79180,
+  "timestampMs": 78940,
+  "confidence": 0.783736
+ },
+ {
+  "text": " حاله",
+  "startMs": 79180,
+  "endMs": 81340,
+  "timestampMs": 79360,
+  "confidence": 0.0578684
+ },
+ {
+  "text": " قبل",
+  "startMs": 81340,
+  "endMs": 81340,
+  "timestampMs": 80080,
+  "confidence": 0.854465
+ },
+ {
+  "text": " الفريق",
+  "startMs": 81340,
+  "endMs": 81340,
+  "timestampMs": 80400,
+  "confidence": 0.897325
+ },
+ {
+  "text": "اكتب",
+  "startMs": 81543,
+  "endMs": 82273,
+  "timestampMs": 82073,
+  "confidence": 0.350316
+ },
+ {
+  "text": " فريقك",
+  "startMs": 82273,
+  "endMs": 83393,
+  "timestampMs": 82413,
+  "confidence": 0.49071
+ },
+ {
+  "text": " و",
+  "startMs": 83393,
+  "endMs": 83653,
+  "timestampMs": 82973,
+  "confidence": 0.118107
+ },
+ {
+  "text": " اكتب",
+  "startMs": 83653,
+  "endMs": 84433,
+  "timestampMs": 83013,
+  "confidence": 0.307386
+ },
+ {
+  "text": " فريقك",
+  "startMs": 84433,
+  "endMs": 85423,
+  "timestampMs": 83373,
+  "confidence": 0.838087
+ },
+ {
+  "text": " في",
+  "startMs": 85423,
+  "endMs": 85433,
+  "timestampMs": 83713,
+  "confidence": 0.632352
+ },
+ {
+  "text": " التعليقات",
+  "startMs": 85433,
+  "endMs": 85563,
+  "timestampMs": 83853,
+  "confidence": 0.824931
+ },
+ {
+  "text": " و",
+  "startMs": 85563,
+  "endMs": 85573,
+  "timestampMs": 84493,
+  "confidence": 0.548937
+ },
+ {
+  "text": " مبعث",
+  "startMs": 85573,
+  "endMs": 85613,
+  "timestampMs": 84573,
+  "confidence": 0.125896
+ },
+ {
+  "text": " لك",
+  "startMs": 85613,
+  "endMs": 85693,
+  "timestampMs": 84973,
+  "confidence": 0.740573
+ },
+ {
+  "text": " الكون",
+  "startMs": 85693,
+  "endMs": 86033,
+  "timestampMs": 85193,
+  "confidence": 0.361139
+ },
+ {
+  "text": " و",
+  "startMs": 86033,
+  "endMs": 86213,
+  "timestampMs": 86353,
+  "confidence": 0.601543
+ },
+ {
+  "text": " من",
+  "startMs": 86213,
+  "endMs": 86693,
+  "timestampMs": 86473,
+  "confidence": 0.654561
+ },
+ {
+  "text": " غزة",
+  "startMs": 86693,
+  "endMs": 87153,
+  "timestampMs": 86593,
+  "confidence": 0.492781
+ },
+ {
+  "text": " للعالم",
+  "startMs": 87153,
+  "endMs": 88193,
+  "timestampMs": 87573,
+  "confidence": 0.85714
+ },
+ {
+  "text": " يلا",
+  "startMs": 88193,
+  "endMs": 88893,
+  "timestampMs": 88673,
+  "confidence": 0.58807
+ },
+ {
+  "text": " سلام",
+  "startMs": 88893,
+  "endMs": 90160,
+  "timestampMs": 89013,
+  "confidence": 0.676945
+ }
+]
